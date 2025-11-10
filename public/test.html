@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electricity Dashboard</title>
+  <link rel="stylesheet" href="style.css" /> <!--ini buat import css-->
+</head>
+<body>
+  <header>
+    <div class="title">
+      <span id="title-name">Perancangan Proyek</span>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="section-title">Monitoring Dashboard</h2>
+    <hr />
+
+    <section class="card-container"> <!--Ini buat card sensor-->
+      <div class="card">
+        <h3>Daya Terpakai Per Bulan</h3>
+        <p id="kwh"> Not Detected</p>
+      </div>
+      <div class="card">
+        <h3>Suhu</h3>
+        <p id="suhu"> Not Detected</p>
+      </div>
+      <div class="card">
+        <h3>Humid</h3>
+        <p id="humid">Not Detected</p>
+      </div>
+      <div class="card">
+        <h3>Pergerakan Object</h3>
+        <p id="object">Not Detected</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <nav>
+      <button class="nav-btn active">HOME</button>
+      <!-- <button class="nav-btn">FITUR</button> -->
+    </nav>
+  </footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+    "name": "basic-socket",
+    "version": "0.0.1",
+    "description": "arduino to web server",
+    "dependencies": {
+        "@serialport/parser-readline": "^12.0.0",
+        "body-parser": "^2.2.0",
+        "express": "^5.1.0",
+        "serialport": "^9.2.8",
+        "socket.io": "^2.5.1"
+    }
+}
